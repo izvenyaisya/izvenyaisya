@@ -1,0 +1,61 @@
+<svg width="900" height="256" viewBox="0 0 900 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Никита Панкин — Middle+ Fullstack-разработчик">
+  <defs>
+    <radialGradient id="glow" cx="92%" cy="12%" r="55%">
+      <stop offset="0%" stop-color="#4949ff" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#f5f5f5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="-100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="42%" stop-color="#171717"/>
+      <stop offset="50%" stop-color="#4949ff"/>
+      <stop offset="58%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#171717"/>
+      <animate attributeName="x1" values="-100%;100%" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#171717" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="255" rx="14" fill="#f5f5f5" stroke="#171717" stroke-opacity="0.16"/>
+  <rect x="1" y="1" width="898" height="254" rx="13.5" fill="url(#dots)"/>
+  <rect x="1" y="1" width="898" height="254" rx="13.5" fill="url(#glow)"/>
+
+  <!-- Top meta line -->
+  <circle cx="46" cy="40" r="4" fill="#4949ff"/>
+  <text x="58" y="44" fill="#525252" font-family="'Martian Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="0.02em">izvenyaisya.ru · Ставрополь · удалённо / гибрид</text>
+
+  <!-- Shiny Hero Title -->
+  <text x="42" y="106" fill="url(#shine)" font-family="'Martian Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="44" font-weight="700" letter-spacing="-1.6">Никита Панкин</text>
+
+  <!-- Role -->
+  <text x="42" y="142" fill="#4949ff" font-family="'Martian Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="16" font-weight="600">Middle+ Fullstack-разработчик · Node.js, TypeScript, React</text>
+
+  <!-- Lead -->
+  <text x="42" y="172" fill="#525252" font-family="'Martian Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13">Веб-сервисы, SaaS, CRM/ERP и мобильные приложения для бизнеса · с июля 2022</text>
+
+  <!-- Main stack pills (mirroring .techList) -->
+  <g font-family="'Martian Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#171717">
+    <rect x="42" y="196" width="80" height="28" rx="6" fill="#ebebeb" stroke="#171717" stroke-opacity="0.18"/>
+    <text x="82" y="214" text-anchor="middle">Node.js</text>
+
+    <rect x="132" y="196" width="102" height="28" rx="6" fill="#ebebeb" stroke="#171717" stroke-opacity="0.18"/>
+    <text x="183" y="214" text-anchor="middle">TypeScript</text>
+
+    <rect x="244" y="196" width="66" height="28" rx="6" fill="#ebebeb" stroke="#171717" stroke-opacity="0.18"/>
+    <text x="277" y="214" text-anchor="middle">React</text>
+
+    <rect x="320" y="196" width="80" height="28" rx="6" fill="#ebebeb" stroke="#171717" stroke-opacity="0.18"/>
+    <text x="360" y="214" text-anchor="middle">Next.js</text>
+
+    <rect x="410" y="196" width="74" height="28" rx="6" fill="#ebebeb" stroke="#171717" stroke-opacity="0.18"/>
+    <text x="447" y="214" text-anchor="middle">NestJS</text>
+
+    <rect x="494" y="196" width="44" height="28" rx="6" fill="#ebebeb" stroke="#171717" stroke-opacity="0.18"/>
+    <text x="516" y="214" text-anchor="middle">Go</text>
+
+    <rect x="548" y="196" width="104" height="28" rx="6" fill="#ebebeb" stroke="#171717" stroke-opacity="0.18"/>
+    <text x="600" y="214" text-anchor="middle">PostgreSQL</text>
+  </g>
+</svg>
