@@ -115,7 +115,7 @@
       <sub>Алгоритмы · Хакатон · Пет-проект</sub><br /><br />
       <strong>ТрекGo:</strong> Дуглас — Пекер на Go и JS/TS + gRPC.<br />
       <strong>Столото:</strong> бэкенд конструктора лотерей на Go — <strong>3-е место на ЧР</strong>.<br />
-      <strong>QR-декодер:</strong> расширение Chrome и Firefox — <strong>880 пользователей</strong>.<br /><br />
+      <strong>QR-декодер:</strong> расширение для <a href="https://chromewebstore.google.com/detail/qr-scanner/hdpflhnmmmcdmpmeffakfeegiggcaehc">Chrome</a> и <a href="https://addons.mozilla.org/ru/firefox/addon/qr-scanner/">Firefox</a> — <strong>880 пользователей</strong>.<br /><br />
       <code>Go</code> <code>TypeScript</code> <code>gRPC</code> <code>JavaScript</code>
     </td>
   </tr>
