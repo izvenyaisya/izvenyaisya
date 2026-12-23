@@ -83,39 +83,40 @@
       <code>Node.js</code> <code>NestJS</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Electron</code> <code>Kafka</code> <code>Redis</code> <code>WebRTC</code>
     </td>
     <td width="50%" valign="top">
+      <h4><a href="https://myknotly.ru">Knotly ↗</a></h4>
+      <sub>Собственный проект · Основатель и разработчик</sub><br /><br />
+      <strong>Платформа делового нетворкинга с ИИ.</strong> Живые электронные визитки (QR, NFC, ссылка), умная адресная книга, сообщества и мероприятия (веб и Android). ИИ-подбор знакомств с объяснением взаимной пользы и ИИ-ассистент профиля.<br /><br />
+      <code>Node.js</code> <code>TypeScript</code> <code>Go</code> <code>PostgreSQL</code> <code>pgvector</code> <code>Redis</code> <code>NATS</code> <code>AI</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>Rapilink</h4>
       <sub>Старший разработчик · 11.2024 — 09.2025</sub><br /><br />
       <strong>Платформа частных грузоперевозок в Аргентине.</strong> Архитектура с двумя мобильными приложениями (заказчик / перевозчик) на React Native и общим бэкендом. С командой довёл платформу до протестированного MVP.<br /><br />
       <code>NestJS</code> <code>Go</code> <code>React Native</code> <code>Kafka</code> <code>Redis</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://knamvse.ru">КНАМ («Кавказ на максимум») ↗</a></h4>
       <sub>Старший разработчик · 09.2024 — 12.2025</sub><br /><br />
       <strong>Туристическое приложение.</strong> Серверная часть на NestJS и общее iOS/Android-приложение на Flutter с AR, викторинами и бонусами. Релиз в <strong>App Store, Google Play и RuStore</strong>.<br /><br />
       <code>NestJS</code> <code>Flutter</code> <code>Kafka</code> <code>Redis</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>CRM для геоинженерных изысканий</h4>
       <sub>Старший разработчик · 02.2025 — 04.2025</sub><br /><br />
       <strong>Внутренний монолит на Next.js.</strong> Проекты, документы, задачи, обсуждения и карта работ на сервере компании. Импорт/экспорт геоданных и ролевой доступ к слоям карты.<br /><br />
       <code>Next.js</code> <code>Redis</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/izvenyaisya/douglas-peucker-golang-js">ТрекGo ↗</a></h4>
-      <sub>Алгоритмический компонент · 05.2025</sub><br /><br />
-      <strong>Обработка GPS-треков.</strong> Алгоритм Дугласа — Пекера на Go и JS/TS со сравнением производительности, расчёт расстояния, набора высоты и средней скорости, подключение по gRPC.<br /><br />
-      <code>Go</code> <code>JavaScript/TypeScript</code> <code>gRPC</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Столото · Локальный QR-декодер</h4>
-      <sub>Хакатон (09–12.2025) · Пет-проект (06.2025–03.2026)</sub><br /><br />
-      <strong>Столото:</strong> бэкенд конструктора лотерей и сменные источники энтропии на Go — <strong>3-е место на чемпионате России</strong>.<br />
-      <strong>QR-декодер:</strong> расширение Chrome и Firefox по хоткею/меню — <strong>880 пользователей</strong>.<br /><br />
-      <code>Go</code> <code>JavaScript</code> <code>jsQR</code>
+      <h4><a href="https://github.com/izvenyaisya/douglas-peucker-golang-js">ТрекGo ↗</a> · Столото · QR-декодер</h4>
+      <sub>Алгоритмы · Хакатон · Пет-проект</sub><br /><br />
+      <strong>ТрекGo:</strong> Дуглас — Пекер на Go и JS/TS + gRPC.<br />
+      <strong>Столото:</strong> бэкенд конструктора лотерей на Go — <strong>3-е место на ЧР</strong>.<br />
+      <strong>QR-декодер:</strong> расширение Chrome и Firefox — <strong>880 пользователей</strong>.<br /><br />
+      <code>Go</code> <code>TypeScript</code> <code>gRPC</code> <code>JavaScript</code>
     </td>
   </tr>
 </table>
